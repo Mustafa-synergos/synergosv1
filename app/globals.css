@@ -1,0 +1,409 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================
+   ROOT TYPOGRAPHY SYSTEM
+========================================= */
+
+:root {
+  font-family: "clother", sans-serif;
+  --font-display: "clother", sans-serif;
+  --font-body: "clother", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+
+
+body {
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  /* background: #000; */
+  color: var(--text-primary);
+  /* perspective: 2000px;
+  transform-style: preserve-3d; */
+}
+
+.max-w-7xl{
+  max-width: 1280px;
+}
+p {
+  line-height: 1.5;
+}
+.text-grey {
+  color: #AEAEAE;
+}
+.text-grey-400{
+   color: #AEAEAE;
+}
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+body::-webkit-scrollbar {
+  width: 10px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* =========================================
+   UTILITIES
+========================================= */
+
+@layer utilities {
+  .text-gray,
+  .text-gray-400,
+  .text-gray-500 {
+    color: #AEAEAE !important;
+  }
+
+  a.text-gray:hover,
+  a.text-gray-400:hover,
+  a.text-gray-500:hover,
+  .text-gray a:hover,
+  .text-gray-400 a:hover,
+  .text-gray-500 a:hover {
+    color: #FF0000 !important;
+  }
+
+  a.text-gray:active,
+  a.text-gray-400:active,
+  a.text-gray-500:active,
+  .text-gray a:active,
+  .text-gray-400 a:active,
+  .text-gray-500 a:active {
+    color: #FFFFFF !important;
+  }
+
+  /* =========================
+     GLASS PANEL
+  ========================= */
+
+  .glass-panel {
+    @apply bg-slate-950/65 backdrop-blur-xl border border-white/10;
+  }
+
+  /* =========================
+     RESPONSIVE H1
+  ========================= */
+
+  .responsive-h1 {
+    font-family: var(--font-display);
+    font-size: clamp(65px, 10vw, 194px);
+    line-height: 0.88;
+    font-weight: 700;
+    letter-spacing: var(--letter-extra-tight);
+    text-transform: uppercase;
+  }
+
+  /* =========================
+     RESPONSIVE H2
+  ========================= */
+
+  .responsive-h2 {
+    font-family: var(--font-display);
+    font-size: clamp(27px, 4.5vw, 69px);
+    line-height: 0.95;
+    font-weight: 700;
+    letter-spacing: var(--letter-tight);
+    text-transform: uppercase;
+  }
+
+  /* =========================
+     LARGE CINEMATIC H2
+  ========================= */
+
+  .responsive-large-h2 {
+    font-family: var(--font-display);
+    font-size: clamp(38px, 8vw, 134px);
+    line-height: 0.9;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+  }
+
+  /* =========================
+     SYNERGY ENGINE HEADING
+  ========================= */
+
+  .responsive-synergy-heading {
+    font-family: var(--font-display);
+    font-size: clamp(38px, 8vw, 134px);
+    line-height: 0.88;
+    font-weight: 700;
+    letter-spacing: -0.06em;
+    text-transform: uppercase;
+  }
+
+  /* =========================
+     H3 DISPLAY
+  ========================= */
+
+  .responsive-clother-h3 {
+    font-family: var(--font-display);
+    font-size: clamp(22px, 4vw, 52px);
+    line-height: 1;
+    font-weight: 200;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+  }
+
+  /* =========================
+     PARAGRAPH
+  ========================= */
+
+  .responsive-paragraph {
+    font-family: var(--font-body);
+    font-size: clamp(16px, 1.1vw, 18px);
+    line-height: 1.5;
+    font-weight: 300;
+    color: var(--text-secondary);
+  }
+
+  /* =========================
+     CLOTHER PARAGRAPH
+  ========================= */
+
+  .responsive-clother-paragraph {
+    font-family: var(--font-display);
+    font-size: clamp(15px, 1vw, 16px);
+    line-height: 1.5;
+    font-weight: 300;
+    color: var(--text-secondary);
+  }
+
+  /* =========================
+     CTA TEXT
+  ========================= */
+
+  .responsive-cta {
+    font-family: var(--font-body);
+    font-size: clamp(16px, 1vw, 18px);
+    line-height: 1;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
+  /* =========================
+     RED SPAN
+  ========================= */
+
+  .responsive-red-span {
+    font-family: var(--font-display);
+    font-size: clamp(18px, 2vw, 28px);
+    line-height: 1;
+    font-weight: 200;
+    letter-spacing: -0.02em;
+    color: #ff3b30;
+    text-transform: uppercase;
+  }
+
+  /* =========================
+     CLOTHER RED SPAN
+  ========================= */
+
+  .responsive-clother-red-span {
+    font-family: var(--font-display);
+    font-size: clamp(16px, 1.3vw, 20px);
+    line-height: 1;
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: -0.01em;
+    color: #ff3b30;
+  }
+
+  /* =========================
+     SYNERGY SELECT TEXT
+  ========================= */
+
+  .synergy-select-text {
+    font-family: var(--font-display);
+    font-size: clamp(20px, 2vw, 28px);
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+  }
+
+  /* =========================
+     LABELS
+  ========================= */
+
+  .font-clother-label {
+    font-family: var(--font-display);
+    font-size: clamp(18px, 2vw, 28px);
+    line-height: 1;
+    font-weight: 200;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  /* =========================
+     SECTION SPACING
+  ========================= */
+
+  .section-spacing {
+    padding-top: clamp(80px, 10vw, 180px);
+    padding-bottom: clamp(80px, 10vw, 180px);
+  }
+
+  /* =========================
+     CONTAINER WIDTH
+  ========================= */
+
+  .cinematic-container {
+    width: min(100% - 40px, 1800px);
+    margin-inline: auto;
+  }
+
+  /* =========================
+     PREMIUM TEXT BALANCE
+  ========================= */
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* =========================
+     HIDE SCROLLBAR
+  ========================= */
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* =========================================
+   MOBILE OPTIMIZATION
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+  .responsive-h1 {
+    line-height: 0.9;
+  }
+
+  .responsive-large-h2 {
+    line-height: 0.95;
+  }
+
+  .responsive-synergy-heading {
+    line-height: 0.92;
+  }
+
+  .responsive-paragraph {
+    line-height: 1.5;
+  }
+
+  .cinematic-container {
+    width: calc(100% - 24px);
+  }
+}
+
+/* =========================================
+   TESTIMONIALS SWIPER PAGINATION
+========================================= */
+
+.testimonial-swiper .swiper-pagination {
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonial-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  margin: 0 4px;
+  opacity: 1;
+  background: #3a3a3a;
+  border-radius: 50%;
+  transition: all 0.3s ease-out;
+}
+
+.testimonial-swiper .swiper-pagination-bullet-active {
+  background: #ffffff;
+  transform: scale(1.2);
+}
+
+/* ==================================================
+   TABLET = MOBILE REPLICA
+   768px - 1023px ONLY
+================================================== */
+
+/* =========================================
+   TABLET HERO ONLY
+========================================= */
+
+@media (min-width: 768px) and (max-width: 1280px) {
+
+  /* Hero content positioning */
+  .hero-content {
+    max-width: 450px;
+    width: auto;
+    margin: auto;
+  }
+  .responsive-h2{
+    font-size: 24px;
+  }
+  .responsive-h1{
+    font-size: 79px;
+  }
+  .responsive-large-h2 {
+    font-size: 80px;
+  }
+  .responsive-synergy-heading{
+     font-size: 80px;
+  }
+  .responsive-red-span{
+    font-size: 20px;
+  }
+  .ambition-content{
+    padding-top: 0;
+    max-width: 650px;
+    width: auto;
+    margin: 0 auto;
+  }
+}
+
+.star-field path {
+  transform-origin: center;
+  animation: twinkle 3s infinite ease-in-out;
+}
+
+/* Random-looking delays */
+.star-field path:nth-child(3n) {
+  animation-delay: 0.5s;
+}
+
+.star-field path:nth-child(5n) {
+  animation-delay: 1s;
+}
+
+.star-field path:nth-child(7n) {
+  animation-delay: 1.5s;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
